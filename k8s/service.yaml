@@ -1,0 +1,15 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: cloud-ops-demo
+  labels:
+    app: cloud-ops-demo
+spec:
+  type: ClusterIP
+  selector:
+    app: cloud-ops-demo
+  ports:
+    - name: http
+      port: 80
+      targetPort: http
+      protocol: TCP
